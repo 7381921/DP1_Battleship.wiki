@@ -2,10 +2,10 @@
 
 ## <u> List of all files and description:<u><br>
 
-<u>At the master branch:<u><br>
-.gitignor: used it to determine which files and directories to ignore, before making a commit <br>
 ***
 
+<u>At the master branch:<u><br>
+.gitignor: used it to determine which files and directories to ignore, before making a commit <br>
 README.md: README.md is used to generate the html summary at the bottom of projects<br>
 build.sh: Compiling the sources contained in the repository<br>
 clean.sh: Remove unnecessary files<br>
