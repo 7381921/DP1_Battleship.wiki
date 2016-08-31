@@ -1,10 +1,11 @@
-Welcome to the DP1_Battleship wiki!<br>
+# Welcome to the DP1_Battleship wiki!<br>
 
-<u> List of all files and description:<u><br>
+## <u> List of all files and description:<u><br>
 
 <u>At the master branch:<u><br>
+.gitignor: used it to determine which files and directories to ignore, before making a commit <br>
+***
 
-.gitignor: used it to determine which files and directories to ignore, before making a commit <br><bl>
 README.md: README.md is used to generate the html summary at the bottom of projects<br>
 build.sh: Compiling the sources contained in the repository<br>
 clean.sh: Remove unnecessary files<br>
