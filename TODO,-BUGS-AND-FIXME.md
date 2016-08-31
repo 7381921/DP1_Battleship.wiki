@@ -15,6 +15,7 @@
 
 •	Line 173: 'SwinGame.FillRectangle(Color.White, btnLeft, btnTop, BUTTON_WIDTH, BUTTON_HEIGHT)
 UtilityFunctions.vb:
+
 •	Line 101: 'SwinGame.FillRectangle(Color.Blue, left, top, width, height)
 
 •	Line 121: 'If small Then fillColor = _SMALL_SHIP Else fillColor = _LARGE_SHIP
