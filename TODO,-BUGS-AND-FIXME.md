@@ -8,6 +8,13 @@
 
 •	Line 173: 'SwinGame.FillRectangle(Color.White, btnLeft, btnTop, BUTTON_WIDTH, BUTTON_HEIGHT)
 
+•	Line 244: Case SETUP_MENU_EASY_BUTTON 
+                     SetDifficulty(AIOption.Hard)
+
+•	Line 247: Case SETUP_MENU_MEDIUM_BUTTON
+                     SetDifficulty(AIOption.Hard)
+
+
 ## GameController.vb:
 •	Line 84: 'AddHandler _human.PlayerGrid.Changed, AddressOf GridChanged
 
@@ -15,6 +22,7 @@
 
 ## DeploymentController.vb:
 •	Line 68: _currentDirection = Direction.LeftRight
+
 
 UtilityFunctions.vb:
 
