@@ -1,9 +1,9 @@
 <h1> Design Document </h1>
 
 <h2> 1. Team and Title Details </h2>
-**Title:** Battleship
+<h3>Title:</h3> Battleship
 
-**Team Members:** Suresh kumar (1755463), Matthew Chhean (7381921), Bao Nguyen (100651220)
+<h3>Team Members:</h3> Suresh kumar (1755463), Matthew Chhean (7381921), Bao Nguyen (100651220)
 <h2> 2. Overview of the gameplay </h2>
 <h2> 3. Game screens and flow </h2>
 <h2> 4. User Interface </h2>
