@@ -6,9 +6,9 @@ Title: Battleship
 Team Members: Suresh kumar (1755463), Matthew Chhean (7381921), Bao Nguyen (100651220)
 <h2> 2. Overview of the gameplay </h2><br>
 <b>Overview:</b> <br>
-Battleship is a guessing game for two players. The game is a pad-and-pencil style playing on two grid view screen. 
+Battleship is a guessing game for two players. The game is a pad-and-pencil style playing on two grid view screen. <br>
 Tager platform: Battleship is an online PC game and possibly can be run on mobile platform. <br>
-Target platform: Battleship is an online PC game and possibly can be run on mobile platform. <br>
+
 
 <h2> 3. Game screens and flow </h2>
 <b>Intro/Splash screen:</b><br>
