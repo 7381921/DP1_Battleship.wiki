@@ -1,4 +1,4 @@
-<h1>Functional issues</h1.
+<h1>Functional issues</h1>
 •	Ship is not moving on the block the user wants it move it is moving two blocks down.
 
 •	At the moment the whole code is just moving the ships, but not performing the tasks as it is supposed to do.
