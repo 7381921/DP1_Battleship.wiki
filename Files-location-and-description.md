@@ -4,7 +4,6 @@
 
 ***
 
-# At the master branch:<br>
 **.gitignor:** used it to determine which files and directories to ignore, before making a commit <br>
 **README.md:** README.md is used to generate the html summary at the bottom of projects<br>
 **build.sh:** Compiling the sources contained in the repository<br>
