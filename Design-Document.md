@@ -1,19 +1,19 @@
 <h1> Design Document </h1>
 
 <h2> 1. Team and Title Details </h2>
-<h3>Title:</h3> Battleship
+Title: Battleship
 
-<h3>Team Members:</h3> Suresh kumar (1755463), Matthew Chhean (7381921), Bao Nguyen (100651220)
+Team Members: Suresh kumar (1755463), Matthew Chhean (7381921), Bao Nguyen (100651220)
 <h2> 2. Overview of the gameplay </h2>
 <h2> 3. Game screens and flow </h2>
 <h2> 4. User Interface </h2>
 ![](http://img.bhs4.com/ED/A/EDA94DBEFB016BD20BF26E901A6F599682B5F8C0_lis.jpg)
 
-**Game board:**
+<h3>Game board:</h3>
 
 Battleships is a 2 player game; each side has their own board; each player has a choice of placing the ships of the grid of the board in either vertical or horizontal positioning. If a player shoots and misses, you put an indicator on the missed spot so the player remembers which position. If the player hits a ship, then the player would place a red mark on where the opponent was hit and get another turn until the opponent misses. 
 
-**Ships:**
+<h3>Ships:</h3>
 
 Each ship has different sizes, these sizes take multiple grid blocks, so careful placement of each battleship is crucial. You cannot see your opponent’s ships; they are hidden until you hit your opponent’s ships.
 
