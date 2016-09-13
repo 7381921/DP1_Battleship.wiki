@@ -37,8 +37,13 @@ Each ship has different sizes, these sizes take multiple grid blocks, so careful
 Each player has two 10X10 grids, one where player places its ships, and for recording opponent shots, while the second grid is for recording player own shots. When the game starts both the players secretly place their ships of five different sizes on the grids horizontally or vertically by using the cursor and to place it on grid by right click. Player can’t place ships on top of each other. When all the ships are played each player play turn by turn, by clicking on one of the blocks on the grid if the block has the opponent ship placed there, a red cross is placed, which is shown on both the screen, if not a green dot is placed there. Now the player has to keep guessing is the ship lies upright or right, and when the ship is sunk it will be coloured red.  Whichever player sinks opponent all ships first will win the game.
 <h2> 6. Assets: </h2>
 Although the game looks quite simple but we need some resources to put it in shape. 
+
 •	5 different size ship images
+
 •	Explosion sound when the ship is hit by opponent
+
 •	Shooting and miss hit sounds
+
 •	Scores for player to see who is winning or losing.
+
 •	Background game sound
