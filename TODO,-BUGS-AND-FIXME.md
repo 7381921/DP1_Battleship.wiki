@@ -16,6 +16,11 @@
 ## DeploymentController.vb:
 •	Line 68: _currentDirection = Direction.LeftRight
 
+UtilityFunctions.vb:
+
+•	Line 101: 'SwinGame.FillRectangle(Color.Blue, left, top, width, height)
+
+•	Line 121: 'If small Then fillColor = _SMALL_SHIP Else fillColor = _LARGE_SHIP
 
 # FIXME comment:
 ## MenuController.vb:
@@ -24,9 +29,3 @@
 •	Line 126: 'Clears the Screen to Black_
 
 •	Line 139: 'Clears the Screen to Black_
-
-UtilityFunctions.vb:
-
-•	Line 101: 'SwinGame.FillRectangle(Color.Blue, left, top, width, height)
-
-•	Line 121: 'If small Then fillColor = _SMALL_SHIP Else fillColor = _LARGE_SHIP
