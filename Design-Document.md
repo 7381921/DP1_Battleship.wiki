@@ -9,7 +9,7 @@ Battleship is a guessing game for two players. The game is a pad-and-pencil styl
 Tager platform: Battleship is an online PC game and possibly can be run on mobile platform. <br>
 
 
-<h2> 3. Game screens and flow </h2>
+<h3> 3. Game screens and flow </h3>
 <b>Intro/Splash screen:</b><br>
 Intro screen of the game simply show the battleship title and a prompt to access the main menu<br>
 <b>Main menu screen:</b><br>
