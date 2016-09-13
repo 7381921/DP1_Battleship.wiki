@@ -1,1 +1,1 @@
-<h1>EXTENSION IDEAS</h1>
+<h1>Extention Idea</h1>
