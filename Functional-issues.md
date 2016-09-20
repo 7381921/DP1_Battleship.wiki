@@ -13,3 +13,5 @@
 
 •	Difficulty level even it is selected easy is doing hard level
 
+
+<h2>Additional function idea:</h2>
