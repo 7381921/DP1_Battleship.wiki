@@ -1,5 +1,5 @@
 <h1>Missing Code Documentation</h1>
-These are the files where soem part of it has to be documented.
+These are the files where some part of the code has to be documented.
 
 <h2>Ship.vb</h2>
 <h2>AIPlayer.vb</h2>
