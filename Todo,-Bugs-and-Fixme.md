@@ -41,7 +41,7 @@
 
                   _currentDirection = Direction.LeftRight
 
-*       Line 92:
+•	Line 92: 
 
                  row = Convert.ToInt32(Math.Floor((mouse.Y) / (CELL_HEIGHT + CELL_GAP)))
 
